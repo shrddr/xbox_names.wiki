@@ -102,9 +102,9 @@ RenderDrawableBase
     ├── RenderDrawableMode24
     ├── RenderDrawableMode25
     └── RenderDrawableUpload
-        ├── RenderDrawableMode6
+        ├── CEntityBatchDrawHandler
         │   └── RenderDrawableModelShared
-        └── RenderDrawableMode8
+        └── CGrassBatchDrawHandler
 ```
 
 ```
