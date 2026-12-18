@@ -25,9 +25,8 @@ fwRefAwareBase
 ```
 pgBase
 ├── CameraSpringBank
-├── MotionFeatureSchema
-├── crJointData
 ├── fragJoint
+│   └── fragJointWithLimits
 ├── fragJointData
 ├── fragType
 ├── fwuiFlowBlock
@@ -35,9 +34,16 @@ pgBase
 │   ├── State3B063953
 │   ├── StateDispatchScriptEvent
 │   └── StatePauseRenderPhase
-├── grcTextureDictionary
 ├── grcVertexBufferArrayResource
+├── pgBaseRefCounted
+│   ├── MotionFeatureSchema
+│   ├── crJointData
+│   └── crSkeletonData
 ├── pgDictionary
+├── pgDictionary<grcTexture>
+├── pgDictionary<gtaDrawable>
+├── pgDictionary<pgBase>
+├── pgDictionary<pgBaseRefCounted>
 ├── pgMappedPayload
 ├── pgMappedPayloadHolder
 ├── phArchetype
