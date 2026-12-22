@@ -31,6 +31,8 @@ fwRefAwareBase
     └── fwEntity
         └── CEntity
             ├── CBuilding
+            │   ├── CInteriorInst
+            │   └── CPortalInst
             ├── CDynamicEntity
             │   ├── CObject
             │   ├── CPed
@@ -46,7 +48,10 @@ fwRefAwareBase
             ├── CEntityBatchBase
             │   ├── CEntityBatch
             │   └── CGrassBatch
-            └── CLightEntity
+            ├── CLightEmitterEntity
+            ├── CLightEntity
+            ├── CPtFxSortedEntity
+            └── CVehicleGlassComponentEntity
 ```
 
 ```
