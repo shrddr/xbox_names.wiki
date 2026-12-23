@@ -105,38 +105,38 @@ pgBase
 ```
 RenderDrawableBase
 └── RenderDrawable
+    ├── CPtFxDrawHandler
+    ├── CVehicleGlassDrawHandler
     ├── RenderDrawableBasic
-    │   ├── RenderDrawableMode2
-    │   ├── RenderDrawableMode12
-    │   └── RenderDrawableMode14
+    │   ├── RenderDrawableCable
+    │   ├── RenderDrawableObjectBasic
+    │   └── RenderDrawableShaderStencilBasic
     ├── RenderDrawableDynamic
-    │   ├── RenderDrawableMode3
-    │   ├── RenderDrawableMode18
-    │   └── RenderDrawableMode20
+    │   ├── RenderDrawableLayered
+    │   ├── RenderDrawableObjectDynamic
+    │   └── RenderDrawableRopeInstanced
     ├── RenderDrawableFrag
     │   ├── RenderDrawableDynamicFrag
     │   │   ├── RenderDrawableDynamicFragEx
-    │   │   │   ├── RenderDrawableMode17Base
-    │   │   │   │   └── RenderDrawableMode17
-    │   │   │   └── RenderDrawablePaintedFrag
-    │   │   │       ├── CVehicleDrawHandler
-    │   │   │       └── RenderDrawableMode16
-    │   │   ├── RenderDrawableMode10
-    │   │   ├── RenderDrawableMode15
-    │   │   └── RenderDrawableMode19
-    │   └── RenderDrawableMode11
+    │   │   │   ├── RenderDrawablePaintedFrag
+    │   │   │   │   ├── CVehicleDrawHandler
+    │   │   │   │   └── RenderDrawableObjectPaintedFrag
+    │   │   │   └── RenderDrawableVehiclePaintFrag
+    │   │   │       └── RenderDrawableObjectVehiclePaintFrag
+    │   │   ├── RenderDrawableLayeredFrag
+    │   │   ├── RenderDrawableObjectDynamicFrag
+    │   │   └── RenderDrawableObjectShaderStencilFrag
+    │   └── RenderDrawableShaderStencilFrag
     ├── RenderDrawableGeometry
     │   ├── CPedDrawHandler
-    │   └── RenderDrawableMode21
-    ├── RenderDrawableMode9
-    ├── RenderDrawableMode22
-    ├── RenderDrawableMode23
-    ├── RenderDrawableMode24
-    ├── RenderDrawableMode25
-    └── RenderDrawableUpload
-        ├── CEntityBatchDrawHandler
-        │   └── RenderDrawableModelShared
-        └── CGrassBatchDrawHandler
+    │   └── RenderDrawableObjectPedComponent
+    ├── RenderDrawableLightEmitter
+    ├── RenderDrawableRope
+    ├── RenderDrawableUpload
+    │   ├── CEntityBatchDrawHandler
+    │   │   └── RenderDrawableModelShared
+    │   └── CGrassBatchDrawHandler
+    └── RenderDrawableWeapon
 ```
 
 ```
